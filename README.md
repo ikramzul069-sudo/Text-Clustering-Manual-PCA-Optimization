@@ -44,10 +44,10 @@ Since this project uses Python, traditional compilation (like make or gcc) is no
 Ensure all files (preprocessing.py, clustering.py, and data_train.txt) are placed in the same root directory before execution.
 
 ## 4. Execution
-You run this clustering simulation as a single Python script command through the command line, passing the dataset filename as an argument (sys.argv[1]).
+Run this clustering simulation as a single Python script command through the command line, passing the dataset filename as an argument (sys.argv[1]).
 
 Running the Script:
-Open your terminal, navigate to the project directory, and run the following command:
+Open terminal, navigate to the project directory, and run the following command:
 python clustering.py data_train.txt
 
 Expected Results:
